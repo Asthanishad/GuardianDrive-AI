@@ -1,0 +1,50 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables & secrets
+.env
+*.pem
+*.key
+*.cert
+
+# Biometric and media data
+snapshots/
+evidence/
+captures/
+recordings/
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+
+# Database & local storage
+*.db
+*.sqlite
+*.sqlite3
+data/
+instance/
+
+# Node & Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
